@@ -1,6 +1,6 @@
 Sensor sends two types of data via UDP protocol:
 
-**Metadata** which describe proper data and are being used to inform Monitor about new resource. They are begin send before sending proper data, after that they are transmitted periodically in configurable intervals, in case that the first 
+**Metadata** which describe proper data and are being used to inform Monitor about new resources. They are begin send before sending proper data, after that they are transmitted periodically in configurable intervals, in case that the first 
 package has been lost.
 
 Example json:
