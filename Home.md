@@ -1,0 +1,1 @@
+The sensor application retrieves the data about system and sends it to the Monitor, via UDP connection.
