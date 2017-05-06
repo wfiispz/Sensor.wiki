@@ -7,6 +7,9 @@ Example json:
 ```json
 {  
    "dataType":"Metadata",
+   "resourceID":"030B4A85-1B7C-11CF-9D53-00AA003C9CB6",
+   "name":"MSI Laptop",
+   "description":"PC (MSI, intel i5...)",
    "measuresArray":[  
       {  
          "measureType":"MemoryUsage",
@@ -28,15 +31,14 @@ Corresponding data example json:
 ```json
 {  
    "dataType":"Data",
+   "resourceID":"030B4A85-1B7C-11CF-9D53-00AA003C9CB6",
    "timestamp":"2017-04-29T18:46:19Z",
    "measuresArray":[  
       {  
-         "measureType":"MemoryUsage",
          "measureID":"030B4A82-1B7C-11CF-9D53-00AA003C9CB6",
          "value":"7543"
       },
       {  
-         "measureType":"CpuUsage",
          "measureID":"030B4A82-1B7C-11CF-9D53-00AA003C9CB5",
          "value":"12"
       }
