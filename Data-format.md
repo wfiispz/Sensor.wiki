@@ -32,7 +32,7 @@ Corresponding data example json:
 {  
    "dataType":"Data",
    "resourceID":"030B4A85-1B7C-11CF-9D53-00AA003C9CB6",
-   "timestamp":"2017-04-29T18:46:19Z",
+   "timestamp":"2017-04-29_18:46:19",
    "measuresArray":[  
       {  
          "measureID":"030B4A82-1B7C-11CF-9D53-00AA003C9CB6",
