@@ -6,7 +6,7 @@ package has been lost.
 Example json:
 ```json
 {  
-   "dataType":"Metadata",
+   "datatype":"Metadata",
    "resourceID":"030B4A85-1B7C-11CF-9D53-00AA003C9CB6",
    "name":"MSI Laptop",
    "description":"PC (MSI, intel i5...)",
@@ -30,7 +30,7 @@ Example json:
 Corresponding data example json:
 ```json
 {  
-   "dataType":"Data",
+   "datatype":"Data",
    "resourceID":"030B4A85-1B7C-11CF-9D53-00AA003C9CB6",
    "timestamp":"2017-04-29_18:46:19",
    "measuresArray":[  
